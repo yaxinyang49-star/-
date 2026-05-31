@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>学习笔记素材库</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <aside class="library-panel" aria-label="素材分类">
+        <div class="brand-block">
+          <p class="eyebrow">Study Journal Kit</p>
+          <h1>学习笔记素材库</h1>
+        </div>
+        <nav id="categoryTree" class="category-tree"></nav>
+      </aside>
+
+      <section class="materials-panel" aria-label="素材列表">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">Materials</p>
+            <h2 id="categoryTitle">素材</h2>
+          </div>
+          <span id="materialCount" class="count-pill"></span>
+        </div>
+        <div id="materialGrid" class="material-grid"></div>
+      </section>
+
+      <section class="workspace-panel" aria-label="笔记本预览">
+        <div class="toolbar">
+          <div>
+            <p class="eyebrow">Notebook Preview</p>
+            <h2>动态描绘</h2>
+          </div>
+          <div class="toolbar-actions">
+            <button id="undoButton" type="button">撤销</button>
+            <button id="resetButton" type="button">重置示例</button>
+            <button id="clearButton" type="button">清空</button>
+          </div>
+        </div>
+
+        <div class="desk">
+          <div class="torn-paper"></div>
+          <div class="back-paper back-paper-blue"></div>
+          <div class="back-paper back-paper-yellow"></div>
+          <div class="clip"></div>
+          <div class="notebook">
+            <div class="spiral"></div>
+            <div id="canvas" class="note-page" aria-label="可拖拽笔记画布"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
